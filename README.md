@@ -14,7 +14,7 @@
 **Status:** Thesis submitted, defence passed  
 **Year:** 2026
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wajeeha-urooj/pcos-bmi-endocrine-analysis/blob/main/Mphil_Analysis.ipynb)
+
 
 ---
 
@@ -36,7 +36,7 @@ Additional analyses: Random Forest classification of PCOS status, K-means cluste
 
 ## Dataset
 
-The study used the open, anonymised PCOS dataset by P. Kottarathil (Kaggle, 2020), compiled from ten fertility clinics in Kerala, India:  
+The study used the open, anonymised PCOS dataset, compiled from ten fertility clinics in Kerala, India:  
 https://www.kaggle.com/datasets/prasoonkottarathil/polycystic-ovary-syndrome-pcos
 
 - **Original data:** 541 patients, 42 variables
