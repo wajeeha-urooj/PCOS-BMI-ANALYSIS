@@ -103,7 +103,7 @@ Data collection → Data cleaning → Descriptive analysis → Statistical analy
 ## Repository Contents
 
 ```text
-pcos-bmi-endocrine-analysis/
+PCOS-BMI-ANALYSIS/
 ├── README.md
 └── Mphil_Analysis.ipynb
 ```
@@ -127,7 +127,7 @@ pcos-bmi-endocrine-analysis/
 **Institution:** Hazara University Mansehra  
 **Supervisor:** Dr. Ashfaq Ahmad
 
-This repository accompanies an unpublished MPhil thesis. It contains code only: no participant level data and no thesis text.
+This repository accompanies an unpublished MPhil thesis. 
 
 ---
 
